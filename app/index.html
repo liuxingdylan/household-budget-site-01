@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — Household budget</title>
+<meta name="description" content="Hearth Ledger is a household budget site for the Alvarez family: a dashboard, a budget planner, an expense tracker and four money guides. Static files, no accounts, no tracking.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">⌂</span> Hearth Ledger</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/" data-route="dashboard">Dashboard</a>
+      <a href="#/planner" data-route="planner">Planner</a>
+      <a href="#/tracker" data-route="tracker">Tracker</a>
+      <a href="#/guides" data-route="guides">Guides</a>
+    </nav>
+    <span class="month-badge">November 2026</span>
+  </div>
+</header>
+<main id="view" class="view"></main>
+<footer class="site-footer">
+  <p>Hearth Ledger — a household budget that adds up. Built as static files: no accounts, no tracking, no network requests. Figures show a sample household month.</p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
